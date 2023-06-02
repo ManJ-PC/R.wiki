@@ -148,6 +148,4 @@ pessoas que veêm televisão de manhã, se calhar são idosos...
  ---
  
  
- --
- aposto que eras mto solicitada qdo eras +nova
- ----
+
