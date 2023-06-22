@@ -1,3 +1,6 @@
+Resumo: Foi a falar maioritariamente da redução da dimensionalidade de dados. Depois o prof mostrou no R o código que tem disponibilizado no moodle, e lá está, a ficha depois era para fazer em casa mas fui confirmar e ainda nao está lá 
+
+
 Se 2 variáveis estão altamente correlacionadas, então uma poderá ser descartada. Mas deverá ser visto caso a caso, até porque uma variável pode estar correlacionada com outra, e depois com outra ainda.
 As correlações, no entanto, dizem muito pouco. Às vezes as coordenadas dos pontos alteram e os valores de correlação praticamente não alteram. 
 
