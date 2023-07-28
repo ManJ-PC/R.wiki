@@ -46,6 +46,6 @@ moda caso se tratem var. categóricas
 
 
 --
- excel tem séries carregadas, dias da semana e meses do ano
- desligar cálculo automático do excel
+* excel tem séries carregadas, dias da semana e meses do ano
+* desligar cálculo automático do excel
 
