@@ -5,10 +5,12 @@
 ..
 
 
-resultados é a azul, quanto maior área melhor
+resultados é a azul, quanto maior área melhor 
+
 ---
 
 trazer tripla e dois computsdortes para poder apresentar...
+
 ---	
 
 quentin quaratino é fácil saber que é um filme dele...
